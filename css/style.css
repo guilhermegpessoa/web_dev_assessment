@@ -1,0 +1,492 @@
+/* FONTS DEFINITIONS*/
+@font-face {
+  font-family: 'Lincoln Miller Black';
+  src: url('../assets/fonts/LincolnMillerB-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Lincoln Proxima Nova';
+  src: url('../assets/fonts/Lincoln-ProximaNova-Reg.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Lincoln Proxima Nova';
+  src: url('../assets/fonts/Lincoln-ProximaNova-Sbold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+
+/* GLOBAL STYLES */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #000000;
+  background-color: #ffffff;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+.top-header {
+  background-color: #efefef;
+  text-align: center;
+  padding: 15px 10px;
+  border-bottom: 1px solid #efefef;
+}
+
+.top-header h1 {
+  font-family: 'Lincoln Proxima Nova', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: 0%;
+  line-height: 110.00000000000001%;
+  text-transform: uppercase;
+  text-align: center;
+  vertical-align: middle;
+  color: #000000;
+}
+
+/* HERO BANNER */
+.hero {
+  position: relative;
+  background-color: #000000;
+  color: #ffffff;
+  overflow: hidden;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.4) 0%,
+    rgba(0, 0, 0, 0.1) 40%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+}
+
+.hero-badge {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 2%;
+  margin-bottom: 4px;
+  text-align: center;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.hero-title {
+  font-family: 'Lincoln Miller Black', serif;
+  font-weight: 800;
+  font-size: 36px;
+  margin-bottom: 5px;
+  margin-top: 10px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.hero-subtitle {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 2%;
+  margin-bottom: 30px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.hero-leasing-label {
+  font-family: 'Lincoln Proxima Nova', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 20.11px;
+  letter-spacing: 0%;
+  margin-bottom: 15px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* PRICING GRID */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 25px;
+  margin-top: 25px;
+  position: relative;
+}
+
+.price-item {
+  position: relative;
+  text-align: center;
+}
+
+.price-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: -5px;
+  top: 0%;
+  height: 100%;
+  width: 2px;
+  background-color: #e0e0e0;
+}
+
+.price-value {
+  font-family: 'Lincoln Proxima Nova', sans-serif;
+  font-weight: 600;
+  font-size: 28.95px;
+  line-height: 24.13px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+
+.price-label {
+  font-family: 'Lincoln Proxima Nova', sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 20.11px;
+  letter-spacing: 0%;
+  margin-top: 2px;
+  vertical-align: middle;
+}
+
+/* HERO CTAS */
+.hero-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 1;
+  border-bottom-width: 2px;
+  padding: 12px 54px;
+  margin-top: auto;
+}
+
+.btn {
+  display: block;
+  width: 320px;
+  padding: 12px 20px;
+  font-family: 'Lincoln Proxima Nova', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 15.4px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  text-align: center;
+  border: 4px solid transparent;
+  transition: all 0.25s ease;
+  cursor: pointer;
+
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+}
+
+.btn:hover {
+  background-color: #efefef;
+  color: #324047;
+  box-shadow: inset 0 -4px 0 0 #f26147;
+}
+
+.offer-details-link {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-family: 'Lincoln Proxima Nova', sans-serif;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 15px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.offer-details-link span {
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.25s ease;
+  padding-bottom: 2px;
+}
+
+.offer-details-link:hover span {
+  border-bottom-color: #f26147;
+}
+
+/* MAIN CONTENT BODY */
+.main-content {
+  padding: 15px 0;
+}
+
+.main-content h2 {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #333333;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  vertical-align: middle;
+}
+
+.main-content h2:first-of-type {
+  margin-top: 0;
+}
+
+.main-content p {
+  font-weight: 300;
+  font-size: 14px;
+  color: #000000;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.main-content ul {
+  padding-left: 20px;
+}
+
+.main-content li {
+  font-size: 14px;
+  color: #000000;
+  font-weight: 300;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.main-content a {
+  color: #111111;
+  text-decoration: underline !important;
+  font-weight: 600;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ededed;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+/* MODAL OVERLAY SYSTEM */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  padding: 20px;
+}
+
+.modal-overlay.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-box {
+  background-color: #ffffff;
+  padding: 30px;
+  max-width: 550px;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transform: translateY(-20px);
+  transition: transform 0.3s ease;
+}
+
+.modal-overlay.is-active .modal-box {
+  transform: translateY(0);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #999999;
+}
+
+.modal-close-btn:hover {
+  color: #111111;
+}
+
+.modal-title {
+  font-family: 'Lincoln Proxima Nova', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 15px;
+  color: #111111;
+}
+
+.modal-body {
+  font-size: 13px;
+  color: #555555;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* DESKTOP BREAKPOINT */
+@media (min-width: 768px) {
+  .top-header {
+    padding: 20px 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .top-header h1 {
+    font-size: 32px;
+    line-height: 39.6px;
+  }
+
+  .hero-overlay {
+    padding: 40px 60px;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.75) 0%,
+      rgba(0, 0, 0, 0.4) 50%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+
+  .hero-badge {
+    font-size: 18px;
+    line-height: 38px;
+    margin-bottom: 0;
+  }
+
+  .hero-title {
+    font-size: 60px;
+    letter-spacing: 1%;
+    vertical-align: middle;
+    margin-bottom: 4px;
+    margin-top: 0;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+    line-height: 38px;
+  }
+
+  .pricing-grid {
+    max-width: 380px;
+    margin-bottom: 35px;
+  }
+
+  .pricing-grid .price-item:nth-child(1) {
+    text-align: left;
+  }
+
+  .pricing-grid .price-item:nth-child(2) {
+    text-align: center;
+  }
+
+  .pricing-grid .price-item:nth-child(3) {
+    text-align: right;
+  }
+
+  .price-value {
+    font-size: 36px;
+    line-height: 30px;
+  }
+
+  .price-label {
+    font-size: 16px;
+    line-height: 25px;
+  }
+
+  .hero-ctas {
+    max-width: 600px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 0;
+  }
+
+  .hero-ctas .btn {
+    max-width: 266px;
+    flex: 1 1 calc(50% - 10px);
+  }
+
+  .hero-ctas .offer-details-link {
+    flex: 1 1 100%;
+  }
+
+  .offer-details-link {
+    margin-top: 20px;
+    font-size: 11px;
+  }
+
+  .main-content {
+    padding: 30px 0;
+  }
+
+  .main-content p {
+    padding-left: 5px;
+  }
+
+  .main-content h2 {
+    font-size: 28.24px;
+    line-height: 33px;
+    margin-top: 15px;
+    margin-bottom: 0;
+  }
+}
